@@ -9,7 +9,8 @@ You ask ValidateMe to ensure that your property or variable is something you wan
 
 You can put it inside your setter. For example, if you want you domain's string property to has some value and be greater than 10 characters length, you will do it like below:
 
-`private set {
+`
+private set {
     Validator.SetValidations((_) =>
     {
         value.MustHasValue(_);
@@ -19,7 +20,8 @@ You can put it inside your setter. For example, if you want you domain's string 
     if (this.CheckValidations())
       _name = value;
 
-}`
+}
+`
 
 Inside _Validator.SetValidations_ all the value validations will be set. Then, when you need to check if the value matches all the requisites to be valid, all you need to do is call _this.CheckValidations()_.
 Using ValidateMe like this will generate a single error message for each validation that fails. Then all you need to do to retrieve those messages is call _Notification.Get()_ .
