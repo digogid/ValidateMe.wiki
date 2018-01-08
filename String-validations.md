@@ -32,7 +32,7 @@
 				Checks if string is greater than the specified length
 			</td>
 			<td>
-				<p>_int length_: Value that will be the reference for the string's length </p>
+				<p>_ int length _: Value that will be the reference for the string's length </p>
 			</td>
 		</tr>
 		<tr>
