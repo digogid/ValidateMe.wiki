@@ -32,7 +32,7 @@
 				Checks if string is greater than the specified length
 			</td>
 			<td>
-				<p>int length: Value that will be the reference for the string's length </p>
+				<p>_int length_: Value that will be the reference for the string's length </p>
 			</td>
 		</tr>
 		<tr>
@@ -43,7 +43,7 @@
 				Checks if string is smaller than the specified length
 			</td>
 			<td>
-				<p>int length: Value that will be the reference for the string's length </p>
+				<p>_int length_: Value that will be the reference for the string's length </p>
 			</td>
 		</tr>
 		<tr>
@@ -54,7 +54,7 @@
 				Checks if string has the exact required length
 			</td>
 			<td>
-				<p>int length: Value that will be the reference for the string's length </p>
+				<p>_int length_: Value that will be the reference for the string's length </p>
 			</td>
 		</tr>
 		<tr>
@@ -131,7 +131,7 @@
 				Checks if string is well-formatted.
 			</td>
 			<td>
-				string pattern: A Regular Expression that the string needs to match.
+				_string pattern_: A Regular Expression that the string needs to match.
 			</td>
 		</tr>
 		<tr>
@@ -153,7 +153,7 @@
 				Checks if string has at least X words
 			</td>
 			<td>
-				int X: The minimum words the specified string must has
+				_int X_: The minimum words the specified string must has
 			</td>
 		</tr>
 		<tr>
