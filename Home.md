@@ -27,14 +27,19 @@ This method will return a _IReadOnlyList<string>_. Each string on the list will 
 
 Besides domain validation. You can simply use ValidateMe to check some variables values. As said before, ValidateMe is just an extension library. All methods returns bool values telling whether the validation has failed or not. So, if you want to check if some variable pass some kind of validation, you can use it in a simple if or ternary just as follows:
 
-`
-string email = "mustbe@email.com";
+
+`string email = "mustbe@email.com";
+
 if (email.MustBeEmail(false)) {
+
   //do something with valid email...
-}
-else {
+
+} else {
+
    //do something with invalid email...
+
 }
+
 `
 
 As you can notice, we passed false as parameter to validation method. **This parameter is set default to true** and it is the value that tells ValidateMe methods to create an error notification. So, if you are not interested in create such message, all you need to do is pass false as the first parameter.
