@@ -153,7 +153,7 @@
 				Checks if value is more recent than X
 			</td>
 			<td>
-				DateTime X: Value to be compared
+				<i>DateTime X</i>: Value to be compared
 			</td>
 		</tr>
 		<tr>
@@ -164,7 +164,7 @@
 				Checks if value is older than X
 			</td>
 			<td>
-				DateTime X: Value to be compared
+				<i>DateTime X</i>: Value to be compared
 			</td>
 		</tr>
 		<tr>
@@ -197,7 +197,7 @@
 				Checks if value's year has at least X years from present year
 			</td>
 			<td>
-				int X: Minimum quantity of years value must has 
+				<i>int X</i>: Minimum quantity of years value must has 
 			</td>
 		</tr>
 		<tr>
@@ -208,7 +208,7 @@
 				Checks if value's year has up to X years from present year
 			</td>
 			<td>
-				int X: Maximum quantity of years value must has 
+				<i>int X</i>: Maximum quantity of years value must has 
 			</td>
 		</tr>
 		<tr>
@@ -219,7 +219,7 @@
 				Checks if value's day has at least X days from present day
 			</td>
 			<td>
-				int X: Minimum quantity of days value must has 
+				<i>int X</i>: Minimum quantity of days value must has 
 			</td>
 		</tr>
 		<tr>
@@ -230,7 +230,7 @@
 				Checks if value's day has up to X days from present day
 			</td>
 			<td>
-				int X: Maximum quantity of days value must has 
+				<i>int X</i>: Maximum quantity of days value must has 
 			</td>
 		</tr>
 	</tbody>
