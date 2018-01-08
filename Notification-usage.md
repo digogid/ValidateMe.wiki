@@ -11,6 +11,8 @@ Get method will return all error messages generated until the moment it is calle
 
 `Notification.Get(false)`
 
+In any of the cases above, a <i>IReadOnlyList<string></i< is returned. Each item of the list consists in "Code: Message" structure. 
+
 <h2>Other methods</h2>
 
 If you do not want to retrive the messages and just know if has occurred any error while validating, you can use <i>Count()</i> that will return the number of errors or <i>HasErrors()</i> that will return a boolean whether has errors or not.
