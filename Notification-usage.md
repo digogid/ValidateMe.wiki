@@ -11,7 +11,7 @@ Get method will return all error messages generated until the moment it is calle
 
 `Notification.Get(false)`
 
-In any of the cases above, a <i>IReadOnlyList<string></i> is returned. Each item of the list consists in "Code: Message" structure. 
+In any of the cases above, a <i><pre>IReadOnlyList<string></pre></i> is returned. Each item of the list consists in "Code: Message" structure. 
 
 <h2>Support Properties</h2>
 
