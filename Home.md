@@ -12,8 +12,19 @@ You can put it inside your setter. For example, if you want you domain's string 
 
     Validator.SetValidations(() =>
     {
-        value.MustHasValue();
-        value.MustBeGreaterThan(10);
+        value
+            .MustHasValue()
+            .MustBeGreaterThan(10);
+    });
+
+    /* You can pass a custom name to validations, so the notification message will use it instead the raw property name */
+
+    Validator.SetValidations((name) =>
+    {
+        name = "Friendly-user name";
+        value
+            .MustHasValue(name)
+            .MustBeGreaterThan(10, name);
     });
 
     if (this.CheckValidations())
